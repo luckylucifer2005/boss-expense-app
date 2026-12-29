@@ -20,7 +20,7 @@ To update, install the newest version over the old one. Don't uninstall first, o
 
 ## Your data
 
-- With notification access on, the app checks notifications from Google Pay, PhonePe, Paytm, BHIM and your messages app for payments.
+- With notification access on, the app checks notifications from Google Pay, PhonePe, Paytm, BHIM, Truecaller, Google Messages and Samsung Messages for payments.
 - Expenses are kept on your phone. There is no server and no account.
 - They leave your phone only if you connect a Google Sheet, export a file, or have Android's own backup switched on.
 - Spoken answers are turned into text by your phone's speech service, which may send the audio to its provider, such as Google.
