@@ -4,7 +4,7 @@ An Android app that notices your UPI and bank payments, asks you out loud what e
 
 ## [Download the app](https://github.com/luckylucifer2005/boss-expense-app/raw/main/BossExpense.apk)
 
-Version 1.2, for Android 8 or newer.
+Version 1.3, for Android 8 or newer.
 
 ## Install
 
@@ -18,9 +18,14 @@ To update, install the newest version over the old one. Don't uninstall first, o
 
 Moving to a new phone? Use **Settings > Export CSV** on the old one and **Import CSV** on the new one.
 
+## Small payments
+
+Many banks now send only an email for payments up to ₹500. Turn on email alerts in your bank's app, and notifications in your mail app, so these are noticed too.
+
 ## Your data
 
-- With notification access on, the app checks notifications from Google Pay, PhonePe, Paytm, BHIM, CRED, Amazon, Truecaller, Google Messages, Samsung Messages and your default messages app for payments.
+- With notification access on, the app checks notifications from Google Pay, PhonePe, Paytm, BHIM, CRED, Amazon, Truecaller, Google Messages, Samsung Messages your default messages app, and the main bank apps for payments.
+- It also checks notifications from Gmail, Outlook, Samsung Email and Yahoo Mail, because many banks no longer send an SMS for payments up to ₹500. It uses only mail whose sender name looks like a bank, and ignores the rest. It never opens your inbox.
 - Expenses are kept on your phone. There is no server and no account.
 - They leave your phone only if you connect a Google Sheet, export a file, or have Android's own backup switched on.
 - Spoken answers are turned into text by your phone's speech service, which may send the audio to its provider, such as Google.
